@@ -1,0 +1,77 @@
+/* list.css */
+.list-top-bar {
+    display: flex;
+    justify-content: space-between;
+    /* Envía el total a la derecha */
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.total-badge {
+    background: #e2e8f0;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: #475569;
+}
+
+/* DEFINICIÓN DE COLUMNAS (Asegura alineación) */
+.table-header,
+.table-row {
+    display: grid;
+    grid-template-columns: 160px 1fr 200px 100px;
+    /* Ajusta estos valores según necesites */
+    gap: 15px;
+    align-items: center;
+    padding: 12px 20px;
+}
+
+.table-header {
+    background: #004b40;
+    /* Verde Protección */
+    color: white;
+    font-weight: 600;
+    border-radius: 8px 8px 0 0;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.table-row {
+    border-bottom: 1px solid #f1f5f9;
+    background: white;
+    transition: all 0.2s;
+}
+
+.table-row:hover {
+    background: #f1f8e9;
+}
+
+.prio-number {
+    font-weight: 800;
+    color: #004b40;
+    font-size: 1.1rem;
+    display: block;
+    text-align: center;
+}
+
+.badge {
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.INCIDENTE {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.REQUERIMIENTO {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.CONSULTA {
+    background: #e0f2fe;
+    color: #0369a1;
+}

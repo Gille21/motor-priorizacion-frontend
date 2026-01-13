@@ -1,0 +1,84 @@
+/* Contenedor principal del formulario */
+.modern-form-horizontal {
+    display: flex;
+    flex-direction: row;
+    /* Alinea los grupos a lo largo (Eje X) */
+    align-items: flex-end;
+    /* Alinea el botón con la base de los inputs */
+    gap: 20px;
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    flex-wrap: nowrap;
+    /* Mantiene todo en una sola línea */
+}
+
+/* Cada grupo de campo (Label + Input) */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    /* Label arriba, Input abajo */
+    gap: 8px;
+    /* Espacio entre label e input */
+    flex: 1;
+    /* Hace que todos los campos crezcan proporcionalmente */
+    text-align: left;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #004b40;
+    /* Verde Protección */
+    letter-spacing: 0.5px;
+}
+
+.form-group input,
+.form-group select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-family: 'Inter', sans-serif;
+    width: 100%;
+    box-sizing: border-box;
+    /* Evita que el padding rompa el ancho */
+}
+
+/* Foco del input con el color de acento de Protección */
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #d4e157;
+    /* Verde Lima */
+    box-shadow: 0 0 0 3px rgba(212, 225, 87, 0.2);
+}
+
+/* Contenedor del botón para asegurar alineación */
+.form-button-container {
+    display: flex;
+    padding-bottom: 2px;
+    /* Pequeño ajuste visual para alinear con el input */
+}
+
+.btn-proteccion {
+    background-color: #004b40;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    white-space: nowrap;
+    /* Evita que el texto del botón se rompa */
+    transition: all 0.3s ease;
+}
+
+.btn-proteccion:hover {
+    background-color: #d4e157;
+    color: #004b40;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
